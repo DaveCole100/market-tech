@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { Menu, X } from "lucide-react";
 import { NAV_ITEMS, SECTIONS, siteConfig } from "../config/siteConfig";
+import { BrandMark } from "./BrandMark";
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -51,15 +52,18 @@ export function Header() {
         {/* לוגו (צד סיום — שמאל ב-RTL) */}
         <a
           href={`#${SECTIONS.hero}`}
-          className="flex flex-col leading-none"
+          className="flex items-center gap-2.5"
           aria-label={`${siteConfig.brandName} — לראש העמוד`}
         >
-          <span className="text-xl font-extrabold tracking-tight text-navy">
-            Market Tech
+          <span className="flex flex-col items-end leading-none">
+            <span className="text-xl font-extrabold tracking-tight text-navy">
+              Market Tech
+            </span>
+            <span className="mt-0.5 text-[11px] font-medium text-ink/50">
+              פתרונות דיגיטליים
+            </span>
           </span>
-          <span className="mt-0.5 text-[11px] font-medium text-ink/50">
-            פתרונות דיגיטליים
-          </span>
+          <BrandMark className="h-9 w-9 shrink-0" />
         </a>
 
         {/* כפתור המבורגר (מובייל) */}
@@ -87,7 +91,7 @@ export function Header() {
             className="absolute inset-y-0 end-0 flex w-[82%] max-w-xs animate-rise flex-col bg-base p-5 shadow-2xl"
           >
             <div className="mb-6 flex items-center justify-between">
-              <span className="text-lg font-extrabold text-navy">Market Tech</span>
+              <span className="flex items-center gap-2"><BrandMark className="h-7 w-7" /><span className="text-lg font-extrabold text-navy">Market Tech</span></span>
               <button
                 type="button"
                 className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-navy transition-colors hover:bg-navy/5"

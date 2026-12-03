@@ -23,6 +23,12 @@
     <circle cx="980" cy="240" r="6"/><circle cx="1080" cy="120" r="6"/>
     <circle cx="240" cy="300" r="6"/>
   </g>
+  <!-- Market Tech M symbol -->
+  <g transform="translate(130,215) scale(0.24)">
+    <path d="M0,0L110,0L220,170L220,840L0,840Z" fill="#FFFFFF"/>
+    <rect x="310" y="0" width="220" height="500" fill="#7DD3CD"/>
+    <path d="M620,170L730,0L840,0L840,840L620,840Z" fill="#FFFFFF"/>
+  </g>
   <!-- text (RTL, right-anchored) -->
   <text x="1100" y="340" text-anchor="end" font-family="Heebo, Arial, sans-serif" font-weight="800" font-size="82" fill="#FFFFFF">Market Tech</text>
   <text x="1100" y="410" text-anchor="end" font-family="Heebo, Arial, sans-serif" font-weight="700" font-size="40" fill="#7DD3CD">מרקט-טק פתרונות דיגיטליים</text>
