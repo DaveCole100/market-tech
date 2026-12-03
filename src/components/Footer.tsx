@@ -3,6 +3,7 @@ import { Facebook, Instagram, Linkedin } from "lucide-react";
 import { NAV_ITEMS, SECTIONS, siteConfig } from "../config/siteConfig";
 import { platforms } from "../data/platforms";
 import { LegalModal } from "./LegalModal";
+import { BrandMark } from "./BrandMark";
 
 export function Footer() {
   const [openDoc, setOpenDoc] = useState<string | null>(null);
@@ -20,11 +21,14 @@ export function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {/* מותג */}
           <div>
-            <div className="flex flex-col leading-none">
-              <span className="text-xl font-extrabold text-white">Market Tech</span>
-              <span className="mt-1 text-sm text-white/50">
-                מרקט-טק פתרונות דיגיטליים
-              </span>
+            <div className="flex items-center gap-3">
+              <BrandMark variant="dark" className="h-11 w-11 shrink-0" />
+              <div className="flex flex-col leading-none">
+                <span className="text-xl font-extrabold text-white">Market Tech</span>
+                <span className="mt-1 text-sm text-white/50">
+                  מרקט-טק פתרונות דיגיטליים
+                </span>
+              </div>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/60">
               בית לפלטפורמות, אפליקציות ופתרונות דיגיטליים.
